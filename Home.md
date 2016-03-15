@@ -5,7 +5,11 @@ An Open TX Telemetry Script for reading and announcing battery mAh consumption. 
 
 The pilot can target how much mAh they intend to use that flight, adjust this value as needed, and this will be used as the "Battery".  The Percentage Notification allow for the pilot to receive verbal indication of the "Battery" at the desired intervals.  
 
-** __ During the final 10% of the "Battery" an indication is given at every 1%.   After 100% usage of the "Battery" each additional % used will trigger a "Battery Critical" alarm. __ (FEEDBACK required on this feature)**
+**testing**
+
+_testinbg _
+
+** _ During the final 10% of the "Battery" an indication is given at every 1%.   After 100% usage of the "Battery" each additional % used will trigger a "Battery Critical" alarm. _ (FEEDBACK required on this feature)**
 
 # REQUIREMENTS
 * KISS 24a ESC
