@@ -15,12 +15,10 @@ The pilot can target how much mAh they intend to use that flight, adjust this va
 * OPEN TX 2.1 Firmware on Taranis
 
 # INSTALLATION:
-Download the latest release archive,   https://github.com/DynamikArray/KISS_Battery_Monitor/releases  and then place this file (KISSdata.lua) in the following directory on the SD_CARD of your Taranis
-
-Place that file (KISSdata.lua) in the following directory on the SD_CARD of your Taranis
+Download the latest release archive,   https://github.com/DynamikArray/KISS_Battery_Monitor/releases  and then place the file (KISSdata.lua) in the following directory on the SD_CARD of your Taranis
 ``` SCRIPTS\TELEMETRY ```  (if the TELEMETRY folder does not exist then you may need to create it)
 
-Alternatively you can download only the KISSData.lua file by following this link, https://raw.githubusercontent.com/DynamikArray/KISS_Battery_Monitor/master/KISSdata.lua , then save the file to your computer (Ctrl+S in google chrome, or right-click Save-As on windows), choose save type of "All Files", so that the file extension is not changed and press save.  
+_Alternatively you can download only the KISSData.lua file by following this link, https://raw.githubusercontent.com/DynamikArray/KISS_Battery_Monitor/master/KISSdata.lua , then save the file to your computer (Ctrl+S in google chrome, or right-click Save-As on windows), choose save type of "All Files", so that the file extension is not changed and press save.  _
 
 
 # SETUP:
