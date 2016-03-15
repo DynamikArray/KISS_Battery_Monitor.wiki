@@ -16,36 +16,30 @@ Place this file (KISSdata.lua) in the following directory on the SD_CARD of your
 ``` SCRIPTS\TELEMETRY ```  (if the TELEMETRY folder does not exist then you may need to create it)
 
 # SETUP:
-Attach this script to one of your TELEMETRY screens inside your radio.
+After copying files to correct location on SD cart open your OpenTX Companion and select a model and navigate to the telemetry screen.  Find the portion that allows you to set the Telemetry Screens and Change the Custom Screen Type to "Script" and select the KISSdata script from the list.
+
+![Telemetry Screen Dropdown Select](https://github.com/DynamikArray/KISS_Battery_Monitor/blob/master/DOCS/images/telemetry-screens-custom.PNG)
+
+Save this setting back into your radio, and reboot the radio normally.  
 
 # USAGE
+When the radio starts, select the model you've chosen for telemetry data, and navigate to the correct telemetry page by holding down the [PAGE] button. 
+
+![Telemetry Page - Main Script](https://github.com/DynamikArray/KISS_Battery_Monitor/blob/master/DOCS/images/telemetry-page-script-main.PNG) 
+
 There are two parameters the Pilot may adjust as needed.
 * Target mAh = The amount of mAh the pilot wants to consume.  
 * Notification Percentage = The Percentages the pilot wants the verbal alerts to trigger.
 
 On the main screen of the script, you may adjust the target mAh at anytime using the +/- keys to adjust the value in steps of 10.
 
-Percentages Notification adjust may be accessed by pressing the [MENU] key.  On the Percentages Notification Screen you may adjust the Percentage using the +/- keys.  Pressing the [MENU] key again will bring you back to the main screen of this script.
-
-# USAGE
-After copying files to correct location on SD cart open your OpenTX Companion and select a model and navigate to the telemetry screen.  Find the portion that allows you to set the Telemetry Screens and Change the Custom Screen Type to "Script" and select the KISSdata script from the list.
-
-![Telemetry Screen Dropdown Select](https://github.com/DynamikArray/KISS_Battery_Monitor/blob/master/DOCS/images/telemetry-screens-custom.PNG)
-
-Save this setting back into your radio, and reboot the radio normally.  When the radio starts, select the model you've chosen for telemetry data, and navigate to the correct telemetry page by holding down the [PAGE] button. 
-
-
-![Telemetry Page - Main Script](https://github.com/DynamikArray/KISS_Battery_Monitor/blob/master/DOCS/images/telemetry-page-script-main.PNG) 
-
-
-Once on the main page you may enter the Notifications Percentage Menu by pressing the [MENU] button.  This may be used to set the desired percentages for battery callouts.   
+Percentages Notification adjust may be accessed by pressing the [MENU] key.  On the Percentages Notification Screen you may adjust the Percentage using the +/- keys.  This may be used to set the desired percentages for battery callouts.   
 
 The default is 10%.  This gives an audible alert every 10% of the Target mAh.  
 
 ![Telemetry Page - Percentage Notifications Script](https://github.com/DynamikArray/KISS_Battery_Monitor/blob/master/DOCS/images/telemetry-page-script-percentage-notifications.PNG)
 
-
-
+Pressing the [MENU] key again will bring you back to the main screen of this script.
 
 
 # Known Issues:
