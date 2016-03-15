@@ -6,6 +6,7 @@ After copying files to correct location on SD cart open your OpenTX Companion an
 
 ![Telemetry Screen Dropdown Select](https://github.com/DynamikArray/KISS_Battery_Monitor/blob/master/DOCS/images/telemetry-screens-custom.PNG)
 
+Save this setting back into your radio, and reboot the radio normally.  When the radio starts, select the model you've chosen for telemetry data, and navigate to the correct telemetry page by holding down the [PAGE] button. 
 
 
 
