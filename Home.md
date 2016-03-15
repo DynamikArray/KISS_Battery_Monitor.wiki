@@ -7,9 +7,9 @@ The pilot can target how much mAh they intend to use that flight, adjust this va
 
 **testing**
 
-_testinbg _
+_test_
 
-** _ During the final 10% of the "Battery" an indication is given at every 1%.   After 100% usage of the "Battery" each additional % used will trigger a "Battery Critical" alarm. _ (FEEDBACK required on this feature)**
+** _During the final 10% of the "Battery" an indication is given at every 1%.   After 100% usage of the "Battery" each additional % used will trigger a "Battery Critical" alarm._ (FEEDBACK required on this feature)**
 
 # REQUIREMENTS
 * KISS 24a ESC
