@@ -20,6 +20,8 @@ Download the latest release archive,   https://github.com/DynamikArray/KISS_Batt
 
 _Alternatively you can download only the KISSData.lua file by following this link, https://raw.githubusercontent.com/DynamikArray/KISS_Battery_Monitor/master/KISSdata.lua , then save the file to your computer (Ctrl+S in google chrome, or right-click Save-As on windows), choose save type of "All Files", so that the file extension is not changed and press save._
 
+**_(If you are having issues after installation with sound playbacks not saying percentage, instead saying "miles per hour", "feet", or something other than "Percentage" then ensure you have the correct Open TX 2.1.X SOUND/SYSTEM files installed.  )  Open TX sound packs are available for download here:  http://voices-21.open-tx.org/_**
+
 
 # SETUP:
 After copying files to correct location on SD cart open your OpenTX Companion and select a model and navigate to the telemetry screen.  Find the portion that allows you to set the Telemetry Screens and Change the Custom Screen Type to "Script" and select the KISSdata script from the list.
