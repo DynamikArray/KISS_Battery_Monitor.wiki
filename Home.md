@@ -26,13 +26,14 @@ _Alternatively you can download only the KISSData.lua file by following this lin
 # SETUP:
 After copying files to correct location on SD cart AND the SDCARD folder for your OpenTx Companion, you can open your OpenTX Companion and select a model and navigate to the telemetry screen.  Find the portion that allows you to set the Telemetry Screens and Change the Custom Screen Type to "Script" and select the KISSdata script from the list.
 
-If you do not copy the KISSData.lua script to the local folder of your OpenTX Companion SD Card, then you will have to choose the lua scipt using the internal Taranis menu system.
+***In order to set this option inside of the OpenTx software, you'll need to ensure the KISSdata.lua script is also installed to your OPENTX SDCARD folder***
 
 ![Telemetry Screen Dropdown Select](https://github.com/DynamikArray/KISS_Battery_Monitor/blob/master/DOCS/images/telemetry-screens-custom.PNG)
 
-***In order to set this option inside of the OpenTx software, you'll need to ensure the KISSdata.lua script is also installed to your OPENTX SDCARD folder***
-
 Save this setting back into your radio, and reboot the radio normally.  
+
+*** If you do not copy the KISSData.lua script to the local folder of your OpenTX Companion SD Card, then you will have to choose the lua scipt using the internal Taranis menu system. ***
+
 
 # USAGE
 When the radio starts, select the model you've chosen for telemetry data, and navigate to the correct telemetry page by holding down the [PAGE] button. 
