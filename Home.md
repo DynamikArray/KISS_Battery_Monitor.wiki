@@ -32,7 +32,7 @@ After copying files to correct location on SD cart AND the SDCARD folder for you
 
 Save this setting back into your radio, and reboot the radio normally.  
 
-**_ If you do not copy the KISSData.lua script to the local folder of your OpenTX Companion SD Card, then you will have to choose the lua scipt using the internal Taranis menu system. _**
+** If you do not copy the KISSData.lua script to the local folder of your OpenTX Companion SD Card, then you will have to choose the lua scipt using the internal Taranis menu system. **
 
 
 # USAGE
